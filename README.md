@@ -4,8 +4,8 @@ Official Repo for "MediEval: Probing and Enhancing Medical Reasoning in Large La
 The dataset used in the paper is based on MIMIC IV, which requires an application for access. 
 If you have access to the dataset, save it under the folder \Data, and save UMLS files in \Tools
 
-Using the following script you can generate the dataset used in the paper:
-1_discharge_summary.py
+Using the following script you can generate the dataset used in the paper: \n
+1_discharge_summary.py \n
 2_ehr_tables.py
 3_umls_map.py
 4_create_nli_dataset.py
