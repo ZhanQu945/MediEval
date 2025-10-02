@@ -230,3 +230,6 @@ Proceesed/*
 *.tar
 *.tar.gz
 *.rar
+*.txt
+
+OPENAI_API_KEY.txt
