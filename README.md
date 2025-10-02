@@ -1,25 +1,25 @@
 # MediEval
 Official Repo for "MediEval: Probing and Enhancing Medical Reasoning in Large Language Models"
 
-The dataset used in the paper is based on MIMIC IV, which requires an application for access. 
+The dataset used in the paper is based on MIMIC IV, which requires an application for access.   
 If you have access to the dataset, save it under the folder \Data, and save UMLS files in \Tools
 
-Using the following script you can generate the dataset used in the paper: \n
-1_discharge_summary.py \n
-2_ehr_tables.py
-3_umls_map.py
-4_create_nli_dataset.py
+Using the following script you can generate the dataset used in the paper:  
+1_discharge_summary.py  
+2_ehr_tables.py  
+3_umls_map.py  
+4_create_nli_dataset.py  
 
-Using the following script to split the dataset into train, eval, and test:
+Using the following script to split the dataset into train, eval, and test:  
 prepare_nli_splits.py
 
-Using the following scripts to train and inference an open-source LLM
-train_llama3_classifier.py
+Using the following scripts to train and inference an open-source LLM  
+train_llama3_classifier.py  
 inference_llama3_classifier.py
 
-Using the following script to inference proprietary GPT models
+Using the following script to inference proprietary GPT models  
 inference_gpt4o_classifier.py
 
-Using the following scripts to implement CoRFu:
-build_preference_pairs.py
+Using the following scripts to implement CoRFu:  
+build_preference_pairs.py  
 corfu_experiments.py
